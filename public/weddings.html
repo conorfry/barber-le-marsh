@@ -136,7 +136,20 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     .wed-package p { font-size: 15px; color: var(--warm-grey); line-height: 1.65; flex: 1; }
     .wed-price { font-size: 22px; font-weight: 700; color: var(--charcoal); }
     .wed-price--note { font-size: 15px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; color: var(--red); }
-    .wed-travel { margin-top: 24px; font-size: 14px; color: var(--warm-grey); }
+    .wed-price-sub { font-size: 13px; color: var(--warm-grey); margin-top: -4px; }
+
+    .wed-extras-heading { font-size: 18px; font-weight: 700; margin: 44px 0 8px; }
+    .wed-extras { border-top: 1px solid var(--border); }
+    .wed-extras div {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 16px;
+      padding: 14px 0; border-bottom: 1px solid var(--border-lt);
+    }
+    .wed-extras dt { font-size: 15px; font-weight: 500; }
+    .wed-extras dd { font-size: 15px; font-weight: 700; text-align: right; white-space: nowrap; }
+    .wed-terms { margin-top: 24px; padding-left: 18px; display: grid; gap: 8px; }
+    .wed-terms li { font-size: 14px; color: var(--warm-grey); line-height: 1.6; }
+    .wed-photo .wed-photo-price { margin-top: 20px; font-size: 22px; font-weight: 700; color: var(--cream); }
+    .wed-photo-price span { font-size: 12px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: rgba(220,220,220,.5); margin-left: 8px; }
 
     /* Photography (dark) */
     .wed-photo p { color: rgba(220,220,220,.7); font-size: 16px; line-height: 1.8; max-width: 640px; }
@@ -393,21 +406,37 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     <div class="wed-packages">
       <article class="wed-package">
         <h3>The Groom</h3>
-        <p>Cut, beard tidy and finishing touches for the main man.</p>
+        <p>Cut, beard shape or hot-towel shave, styling and finishing touches for the main man. Groom only.</p>
         <span class="wed-price">£75</span>
+        <span class="wed-price-sub">Saturdays, groom only: £100</span>
       </article>
       <article class="wed-package">
         <h3>The Party</h3>
-        <p>The groom plus up to 4 of his party.</p>
-        <span class="wed-price">From £195</span>
+        <p>The groom plus 4 of his party, each with a cut and beard tidy.</p>
+        <span class="wed-price">£195</span>
       </article>
       <article class="wed-package">
         <h3>The Full House</h3>
-        <p>The whole lot, from grandads to page boys.</p>
-        <span class="wed-price wed-price--note">Price on request</span>
+        <p>The whole lot, from grandads to page boys. The Party plus as many extra adults as you need.</p>
+        <span class="wed-price">From £195</span>
+        <span class="wed-price-sub">+ £30 per extra adult</span>
       </article>
     </div>
-    <p class="wed-travel">Travel included within 20 miles of Burgh le Marsh.</p>
+
+    <h3 class="wed-extras-heading">Extras</h3>
+    <dl class="wed-extras">
+      <div><dt>Extra adult</dt><dd>£30 each</dd></div>
+      <div><dt>Page boy (under 12)</dt><dd>£15 each</dd></div>
+      <div><dt>Photography</dt><dd>£150</dd></div>
+      <div><dt>Early start (before 8am)</dt><dd>£25</dd></div>
+      <div><dt>Travel beyond 20 miles</dt><dd>£15 per extra 10 miles</dd></div>
+    </dl>
+
+    <ul class="wed-terms">
+      <li>Travel included within 20 miles of Burgh le Marsh, which covers Skegness, Louth and Boston.</li>
+      <li>A £50 non-refundable deposit by bank transfer holds your date. The balance is due on the day or one week before.</li>
+      <li>On Saturdays, The Groom is £100 when he's the only one booked, as it means closing the shop for the morning. No other minimum spend applies.</li>
+    </ul>
   </div>
 </section>
 
@@ -417,6 +446,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     <p class="section-label">Optional extra</p>
     <h2 class="section-heading" id="photo-heading">Add photography</h2>
     <p>Want the getting-ready moments captured too? Conor has a background in band photography and can shoot the morning as it happens: the cuts, the suits, the nerves and the laughs. Just ask when you book.</p>
+    <p class="wed-photo-price">£150 <span>introductory price</span></p>
   </div>
 </section>
 
