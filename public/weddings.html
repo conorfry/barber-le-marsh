@@ -86,6 +86,17 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       font-weight: 700;
     }
 
+    /* Full-width photo */
+    .wed-banner { margin: 0; background: var(--charcoal); }
+    .wed-banner img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: 50% 70%;
+    }
+
     /* Steps */
     .wed-steps { list-style: none; display: grid; gap: 16px; margin-top: 32px; counter-reset: step; }
     .wed-step {
@@ -269,6 +280,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     .wed-thanks p { color: var(--warm-grey); font-size: 16px; }
 
     @media (min-width: 700px) {
+      .wed-banner img { aspect-ratio: 16 / 9; object-position: 50% 68%; max-height: 820px; }
       .wed-hero { padding: calc(var(--nav-h) + 80px) 24px 80px; }
       .wed-steps { grid-template-columns: repeat(3, 1fr); }
       .wed-step { grid-template-columns: 1fr; align-content: start; }
@@ -331,6 +343,16 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     <p>Fresh fades, tidy beards and clean lines for the groom, best man, ushers, dads and page boys. You get proper barbering without the faff.</p>
   </div>
 </section>
+
+<!-- Full-width wedding photo -->
+<figure class="wed-banner">
+  <img src="/wedding-party.jpg"
+       srcset="/wedding-party-sm.jpg 800w, /wedding-party.jpg 1600w"
+       sizes="100vw"
+       width="1600" height="1600"
+       loading="lazy" decoding="async"
+       alt="Black and white photo of a groom and his groomsmen in black tie, smiling during an outdoor wedding ceremony">
+</figure>
 
 <!-- How it works -->
 <section class="section section--alt" aria-labelledby="how-heading">
