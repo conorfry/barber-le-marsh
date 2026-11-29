@@ -213,6 +213,31 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       transition: transform .5s ease;
     }
     .product-card:hover .product-media img { transform: scale(1.03); }
+    .product-media .product-img-alt {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      transition: opacity .35s ease, transform .5s ease;
+    }
+    .product-media:hover .product-img-alt,
+    .product-media.show-alt .product-img-alt { opacity: 1; }
+    .product-texture-hint {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--cream);
+      background: rgba(24,23,26,.75);
+      border-radius: 20px;
+      padding: 5px 11px;
+      transition: opacity .25s;
+      pointer-events: none;
+    }
+    .product-media:hover .product-texture-hint,
+    .product-media.show-alt .product-texture-hint { opacity: 0; }
     .product-num {
       position: absolute;
       top: 14px;
@@ -364,6 +389,8 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       <article class="product-card">
         <div class="product-media">
           <img src="/products/01-grooming-hair-clay.jpg?v=2" alt="Barber le Marsh Grooming Hair Clay, 100ml" loading="lazy" width="800" height="800">
+          <img src="/products/01-grooming-hair-clay-texture.jpg" alt="Inside the jar: Barber le Marsh Grooming Hair Clay texture" class="product-img-alt" loading="lazy" width="800" height="800">
+          <span class="product-texture-hint" aria-hidden="true">See texture</span>
           <span class="product-num">No. 01</span>
         </div>
         <div class="product-body">
@@ -382,6 +409,8 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       <article class="product-card">
         <div class="product-media">
           <img src="/products/02-defining-hair-cream.jpg?v=2" alt="Barber le Marsh Defining Hair Cream, 100ml" loading="lazy" width="800" height="800">
+          <img src="/products/02-defining-hair-cream-texture.jpg" alt="Inside the jar: Barber le Marsh Defining Hair Cream texture" class="product-img-alt" loading="lazy" width="800" height="800">
+          <span class="product-texture-hint" aria-hidden="true">See texture</span>
           <span class="product-num">No. 02</span>
         </div>
         <div class="product-body">
@@ -436,6 +465,8 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       <article class="product-card">
         <div class="product-media">
           <img src="/products/05-texture-hair-paste.jpg?v=2" alt="Barber le Marsh Texture Hair Paste, 100ml" loading="lazy" width="800" height="800">
+          <img src="/products/05-texture-hair-paste-texture.jpg" alt="Inside the jar: Barber le Marsh Texture Hair Paste texture" class="product-img-alt" loading="lazy" width="800" height="800">
+          <span class="product-texture-hint" aria-hidden="true">See texture</span>
           <span class="product-num">No. 05</span>
         </div>
         <div class="product-body">
@@ -454,6 +485,8 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       <article class="product-card">
         <div class="product-media">
           <img src="/products/06-shaping-hair-paste.jpg?v=2" alt="Barber le Marsh Shaping Hair Paste, 100ml" loading="lazy" width="800" height="800">
+          <img src="/products/06-shaping-hair-paste-texture.jpg" alt="Inside the jar: Barber le Marsh Shaping Hair Paste texture" class="product-img-alt" loading="lazy" width="800" height="800">
+          <span class="product-texture-hint" aria-hidden="true">See texture</span>
           <span class="product-num">No. 06</span>
         </div>
         <div class="product-body">
@@ -504,6 +537,14 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       navLinks.classList.remove('is-open');
       burger.classList.remove('is-open');
     });
+  });
+</script>
+
+<script>
+  document.querySelectorAll('.product-media').forEach(m => {
+    if (!m.querySelector('.product-img-alt')) return;
+    m.style.cursor = 'pointer';
+    m.addEventListener('click', () => m.classList.toggle('show-alt'));
   });
 </script>
 
