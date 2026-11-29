@@ -1234,6 +1234,35 @@ a   { color: inherit; text-decoration: none; }
 }
 .wed-teaser-btn { border-radius: 999px; padding: 16px 32px; }
 
+
+/* ── Homepage sections ─────────────────────────────── */
+.visually-hidden { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.home-intro-text { font-size: 16px; line-height: 1.75; color: var(--warm-grey); max-width: 560px; margin: 0 auto; }
+.home-features { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 28px; }
+.home-features li {
+  font-size: 13px; font-weight: 600; letter-spacing: .5px;
+  padding: 8px 16px; border-radius: 999px;
+  background: #fff; border: 1px solid var(--border-lt); color: var(--charcoal);
+}
+.home-glance { display: grid; gap: 16px; }
+.home-card { background: #fff; border: 1px solid var(--border-lt); border-radius: var(--radius-lg); padding: 28px 24px; }
+.home-list div { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--border-lt); }
+.home-list div:last-child { border-bottom: 0; }
+.home-list dt { font-size: 15px; color: var(--charcoal); }
+.home-list dd { font-size: 15px; font-weight: 700; white-space: nowrap; }
+.home-list .is-closed dt, .home-list .is-closed dd { color: var(--warm-grey); font-weight: 400; }
+.home-note { font-size: 14px; color: var(--warm-grey); line-height: 1.6; margin-top: 12px; }
+.home-link { display: inline-block; margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--charcoal); text-decoration: underline; text-underline-offset: 3px; }
+.home-cta { text-align: center; margin-top: 32px; }
+.home-cta-btn { border-radius: 999px; padding: 16px 32px; }
+.home-shop-inner { display: grid; gap: 28px; align-items: center; }
+.home-shop-img { width: 100%; max-width: 420px; height: auto; border-radius: var(--radius-lg); margin: 0 auto; display: block; }
+.home-shop-text { margin: 0 0 28px; }
+@media (min-width: 800px) {
+  .home-glance { grid-template-columns: 1fr 1fr; }
+  .home-shop-inner { grid-template-columns: 1fr 1fr; gap: 56px; }
+}
+
 /* ── Responsive ────────────────────────────────────── */
 @media (max-width: 800px) {
   .section-inner--row { grid-template-columns: 1fr; }

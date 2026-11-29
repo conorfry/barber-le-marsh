@@ -29,7 +29,7 @@ const OPENING_HOURS = {
   3: { open: '10:00', close: '18:00' }, // Wednesday
   4: { open: '12:00', close: '20:00' }, // Thursday
   5: { open: '10:00', close: '18:00' }, // Friday
-  6: { open: '10:00', close: '15:00' }, // Saturday
+  6: { open: '10:00', close: '16:00' }, // Saturday
 };
 
 // Online booking is only open on these days for now (subset of OPENING_HOURS).
