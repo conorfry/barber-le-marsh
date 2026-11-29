@@ -132,6 +132,14 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       flex-direction: column;
       gap: 10px;
     }
+    .wed-package--featured { border: 2px solid var(--charcoal); }
+    .wed-badge {
+      align-self: flex-start;
+      font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+      background: var(--charcoal); color: var(--cream);
+      padding: 5px 10px; border-radius: 999px;
+    }
+    .wed-badge--light { background: transparent; color: var(--charcoal); border: 1px solid var(--charcoal); }
     .wed-package h3 { font-size: 20px; font-weight: 700; }
     .wed-package p { font-size: 15px; color: var(--warm-grey); line-height: 1.65; flex: 1; }
     .wed-price { font-size: 22px; font-weight: 700; color: var(--charcoal); }
@@ -297,7 +305,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       .wed-hero { padding: calc(var(--nav-h) + 80px) 24px 80px; }
       .wed-steps { grid-template-columns: repeat(3, 1fr); }
       .wed-step { grid-template-columns: 1fr; align-content: start; }
-      .wed-packages { grid-template-columns: repeat(3, 1fr); }
+      .wed-packages { grid-template-columns: repeat(2, 1fr); }
       .wed-why { grid-template-columns: repeat(3, 1fr); gap: 24px; }
       .wed-why li { border-bottom: none; border-top: 2px solid var(--charcoal); }
       .wed-cta { padding: 48px 40px; }
@@ -404,22 +412,31 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     <p class="section-label">Pricing</p>
     <h2 class="section-heading" id="packages-heading">Packages</h2>
     <div class="wed-packages">
-      <article class="wed-package">
-        <h3>The Groom</h3>
-        <p>Cut, beard shape or hot-towel shave, styling and finishing touches for the main man. Groom only.</p>
-        <span class="wed-price">£75</span>
-        <span class="wed-price-sub">Saturdays, groom only: £100</span>
+      <article class="wed-package wed-package--featured">
+        <span class="wed-badge">Most popular</span>
+        <h3>The Party</h3>
+        <p>The groom plus four of his party (best man, ushers, dads), each with a cut and beard tidy. Everyone sorted, all looking sharp in the photos.</p>
+        <span class="wed-price">£195</span>
+        <span class="wed-price-sub">Five people, under £40 a head</span>
       </article>
       <article class="wed-package">
-        <h3>The Party</h3>
-        <p>The groom plus 4 of his party, each with a cut and beard tidy.</p>
-        <span class="wed-price">£195</span>
+        <span class="wed-badge wed-badge--light">Best value</span>
+        <h3>The Morning</h3>
+        <p>The Party plus photography. Five cuts and beard tidies, with the whole getting-ready morning captured: the cuts, the suits, the nerves and the laughs.</p>
+        <span class="wed-price">£325</span>
+        <span class="wed-price-sub">Save £20 on booking separately</span>
       </article>
       <article class="wed-package">
         <h3>The Full House</h3>
         <p>The whole lot, from grandads to page boys. The Party plus as many extra adults as you need.</p>
         <span class="wed-price">From £195</span>
         <span class="wed-price-sub">+ £30 per extra adult</span>
+      </article>
+      <article class="wed-package">
+        <h3>Just the Groom</h3>
+        <p>Cut, beard shape or hot-towel shave, styling and finishing touches for the main man.</p>
+        <span class="wed-price">£75</span>
+        <span class="wed-price-sub">Saturdays: £100</span>
       </article>
     </div>
 
@@ -435,7 +452,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     <ul class="wed-terms">
       <li>Travel included within 20 miles of Burgh le Marsh, which covers Skegness, Louth and Boston.</li>
       <li>A £50 non-refundable deposit by bank transfer holds your date. The balance is due on the day or one week before.</li>
-      <li>On Saturdays, The Groom is £100 when he's the only one booked, as it means closing the shop for the morning. No other minimum spend applies.</li>
+      <li>Just the Groom is £100 on Saturdays. No other minimum spend applies.</li>
     </ul>
   </div>
 </section>
@@ -445,7 +462,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
   <div class="section-inner">
     <p class="section-label">Optional extra</p>
     <h2 class="section-heading" id="photo-heading">Add photography</h2>
-    <p>Want the getting-ready moments captured too? Conor has a background in band photography and can shoot the morning as it happens: the cuts, the suits, the nerves and the laughs. Just ask when you book.</p>
+    <p>Want the getting-ready moments captured too? Conor has a background in band photography and can shoot the morning as it happens: the cuts, the suits, the nerves and the laughs. Add it to any package, or book The Morning to get The Party and photography together for £325.</p>
     <p class="wed-photo-price">£150 <span>introductory price</span></p>
   </div>
 </section>
@@ -525,9 +542,10 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           <div class="form-group">
             <label for="f-package">Package interested in</label>
             <select id="f-package" name="package">
-              <option value="The Groom">The Groom</option>
-              <option value="The Party">The Party</option>
+              <option value="The Party">The Party (most popular)</option>
+              <option value="The Morning">The Morning (party + photography)</option>
               <option value="The Full House">The Full House</option>
+              <option value="Just the Groom">Just the Groom</option>
               <option value="Not sure yet" selected>Not sure yet</option>
             </select>
           </div>
