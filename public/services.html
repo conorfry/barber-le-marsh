@@ -21,7 +21,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Services & Prices | BARBER LE MARSH — Barbershop in Burgh le Marsh, Lincolnshire</title>
-  <meta name="description" content="Full price list for Barber le Marsh in Burgh le Marsh, near Skegness. Skin fades, style cuts, short back & sides, beard trims, kids and OAP cuts from £6. Book online with Fresha.">
+  <meta name="description" content="Full price list for Barber le Marsh in Burgh le Marsh, near Skegness. Skin fades, tapers, scissor cuts, short back & sides, mullets, kids cuts and beard trims from £6. Book online with Fresha.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="/favicon.png">
@@ -33,42 +33,14 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
     "@type": "OfferCatalog",
     "name": "Barbershop Services",
     "itemListElement": [
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "Service", "name": "Style Cut", "description": "Suitable for skin fade, taper, mullet, flow cut, crop, buzz-fade, afro, scissor cut." },
-        "price": "16.00",
-        "priceCurrency": "GBP"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "Service", "name": "Short Back & Sides", "description": "1/2/3/4 back & sides with a trim on top." },
-        "price": "14.00",
-        "priceCurrency": "GBP"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "Service", "name": "Kids Cut", "description": "Any haircut for those equal to or younger than 13 y/o." },
-        "price": "12.00",
-        "priceCurrency": "GBP"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "Service", "name": "Beard Trim", "description": "Any beard trim with just clippers/foiler." },
-        "price": "6.00",
-        "priceCurrency": "GBP"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "Service", "name": "Single Length All Over", "description": "Single length all over." },
-        "price": "7.00",
-        "priceCurrency": "GBP"
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": { "@type": "Service", "name": "OAP 67+", "description": "Any service for those 67+." },
-        "price": "12.00",
-        "priceCurrency": "GBP"
-      }
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Short Back & Sides", "description": "1/2/3/4 on the back and sides with a trim on top."}, "price": "14.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Classic Haircut / Scissor Cut", "description": "A classic cut with scissors, or clippers and scissors."}, "price": "16.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Skin Fade / Taper", "description": "Faded or tapered on the back and sides, styled on top."}, "price": "16.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mullet / Restyle", "description": "A mullet, or a complete change of style."}, "price": "16.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "One Length", "description": "A single guard all over, no fade."}, "price": "7.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kids Skin Fade (under 12)", "description": "A skin fade for under 12s."}, "price": "14.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Kids Simple Cut (under 12)", "description": "A simple cut for under 12s."}, "price": "12.00", "priceCurrency": "GBP"},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Beard Trim", "description": "Beard trim and tidy."}, "price": "6.00", "priceCurrency": "GBP"}
     ]
   }
   </script>
@@ -137,9 +109,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
   fetch('/api/services')
     .then(r => r.json())
     .then(services => {
-      const hair  = services.filter(s => !s.id.startsWith('bundle') && !s.id.startsWith('beard')).sort((a, b) => a.price - b.price);
-      const beard = services.filter(s => s.id.startsWith('beard')).sort((a, b) => a.price - b.price);
-
+      const byCat = c => services.filter(s => s.category === c);
       const renderGroup = (title, items) => `
         <p class="services-group-label">${title}</p>
         ${items.map(s => `
@@ -157,7 +127,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       `;
 
       document.getElementById('services-menu').innerHTML =
-        renderGroup('Hair & Styling', hair) + renderGroup('Beard', beard);
+        renderGroup("Men's Haircuts", byCat('men')) + renderGroup('Kids (under 12)', byCat('kids')) + renderGroup('Beard & Grooming', byCat('beard'));
     })
     .catch(() => {
       document.getElementById('services-menu').innerHTML = '';

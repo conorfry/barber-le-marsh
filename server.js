@@ -15,12 +15,14 @@ app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
 const SERVICES = [
-  { id: 'oap',                   name: 'OAP 67+',                  price: 12.00, duration: 20, description: 'Any service for those 67+.' },
-  { id: 'single-length',         name: 'Single Length All Over',   price: 7.00,  duration: 15, description: 'Single length all over.' },
-  { id: 'kids-cut',              name: 'Kids Cut',                 price: 12.00, duration: 20, description: 'Any haircut for those equal to or younger than 13 y/o.' },
-  { id: 'short-back-sides',      name: 'Short Back & Sides',       price: 14.00, duration: 20, description: '1/2/3/4 back & sides with a trim on top.' },
-  { id: 'style-cut',             name: 'Style Cut',                price: 16.00, duration: 30, description: 'Suitable for skin fade, taper, mullet, flow cut, crop, buzz-fade, afro, scissor cut.' },
-  { id: 'beard-trim',            name: 'Beard Trim',               price: 6.00,  duration: 10, description: 'Any beard trim with just clippers/foiler.' },
+  { id: 'short-back-sides', name: "Short Back & Sides", price: 14.00, duration: 20, description: "1/2/3/4 on the back and sides with a trim on top.", category: 'men' },
+  { id: 'classic-scissor', name: "Classic Haircut / Scissor Cut", price: 16.00, duration: 30, description: "A classic cut with scissors, or clippers and scissors.", category: 'men' },
+  { id: 'skin-fade-taper', name: "Skin Fade / Taper", price: 16.00, duration: 30, description: "Faded or tapered on the back and sides, styled on top.", category: 'men' },
+  { id: 'mullet-restyle', name: "Mullet / Restyle", price: 16.00, duration: 35, description: "A mullet, or a complete change of style.", category: 'men' },
+  { id: 'one-length', name: "One Length", price: 7.00, duration: 10, description: "A single guard all over, no fade.", category: 'men' },
+  { id: 'kids-skin-fade', name: "Kids Skin Fade (under 12)", price: 14.00, duration: 20, description: "A skin fade for under 12s.", category: 'kids' },
+  { id: 'kids-simple-cut', name: "Kids Simple Cut (under 12)", price: 12.00, duration: 20, description: "A simple cut for under 12s.", category: 'kids' },
+  { id: 'beard-trim', name: "Beard Trim", price: 6.00, duration: 10, description: "Beard trim and tidy.", category: 'beard' },
 ];
 
 // Keyed by JS day-of-week (0=Sun). Days absent = closed.
