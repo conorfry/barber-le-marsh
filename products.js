@@ -2,8 +2,9 @@
 // Used by the product pages (/shop/:slug), the Meta catalogue feed (/catalog.csv)
 // and the Instagram checkout redirect (/checkout).
 //
-// buyUrl: paste each product's Stripe Payment Link here (https://buy.stripe.com/...).
-// While it's empty, the Buy button falls back to the Fresha store.
+// buyUrl: the product's Stripe Payment Link (single-item buy button).
+// stripeProduct: the Stripe product ID, used to build basket checkouts with
+// several items when STRIPE_SECRET_KEY is set on the server.
 
 const FRESHA_STORE_URL = 'https://www.fresha.com/store/barber-le-marsh-shop-h8b1nctg?share=true&pId=2889970';
 
@@ -22,6 +23,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/01-grooming-hair-clay.jpg', '/products/01-grooming-hair-clay-texture.jpg'],
     inStock: true,
+    stripeProduct: 'prod_VmShar6aAxQigj',
     buyUrl: 'https://buy.stripe.com/14AdR86Z11mHd1x0NWaEE00',
   },
   {
@@ -38,6 +40,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/02-defining-hair-cream.jpg', '/products/02-defining-hair-cream-texture.jpg'],
     inStock: true,
+    stripeProduct: 'prod_VmSj3Ef104jeiT',
     buyUrl: 'https://buy.stripe.com/5kQ9AS9796H17Hd9ksaEE01',
   },
   {
@@ -54,6 +57,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/03-sea-salt-spray.jpg'],
     inStock: true,
+    stripeProduct: 'prod_VmSlVgrrt246fc',
     buyUrl: 'https://buy.stripe.com/9B6eVc2IL6H17Hd9ksaEE04',
   },
   {
@@ -70,6 +74,7 @@ const PRODUCTS = [
     category: 'Grooming',
     images: ['/products/04-beard-face-moisturiser.jpg'],
     inStock: true,
+    stripeProduct: 'prod_VmSmQsLWfj0heR',
     buyUrl: 'https://buy.stripe.com/eVq14m0ADghB1iP68gaEE05',
   },
   {
@@ -86,6 +91,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/05-texture-hair-paste.jpg', '/products/05-texture-hair-paste-texture.jpg'],
     inStock: true,
+    stripeProduct: 'prod_VmSkq8gqmKkfQF',
     buyUrl: 'https://buy.stripe.com/28E28qabd8P9gdJ2W4aEE02',
   },
   {
@@ -102,6 +108,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/06-shaping-hair-paste.jpg', '/products/06-shaping-hair-paste-texture.jpg'],
     inStock: true,
+    stripeProduct: 'prod_VmSl9vv8o7N5Nd',
     buyUrl: 'https://buy.stripe.com/3cI3cuabd0iD3qX68gaEE03',
   },
 ];

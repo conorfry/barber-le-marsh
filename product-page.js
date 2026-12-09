@@ -237,18 +237,4 @@ function renderCatalogCsv() {
   return [header, ...rows].map(r => r.map(csvCell).join(',')).join('\n') + '\n';
 }
 
-// Instagram/Facebook "checkout URL": Meta sends shoppers to
-//   /checkout?products=SKU:QTY[,SKU:QTY...]
-// One product → straight to its payment link. Several → the shop page.
-function checkoutRedirect(productsParam) {
-  const items = String(productsParam || '')
-    .split(',')
-    .map(s => decodeURIComponent(s).split(':')[0].trim())
-    .filter(Boolean);
-  const found = items.map(id => PRODUCTS.find(p => p.sku === id)).filter(Boolean);
-  if (found.length === 1) return found[0].inStock ? buyUrlFor(found[0]) : `/shop/${found[0].slug}`;
-  if (found.length > 1) return '/shop.html';
-  return '/shop.html';
-}
-
-module.exports = { renderProductPage, renderCatalogCsv, checkoutRedirect, PRODUCTS, FRESHA_STORE_URL };
+module.exports = { renderProductPage, renderCatalogCsv, PRODUCTS, FRESHA_STORE_URL };
