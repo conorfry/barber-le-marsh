@@ -127,6 +127,24 @@ function writeBookings(data) {
   fs.writeFileSync(BOOKINGS_FILE, JSON.stringify(data, null, 2));
 }
 
+// ── Shop: product pages, Meta catalogue feed, Instagram checkout ───────────
+
+const { renderProductPage, renderCatalogCsv, checkoutRedirect, PRODUCTS } = require('./product-page');
+
+app.get('/shop/:slug', (req, res) => {
+  const product = PRODUCTS.find(p => p.slug === req.params.slug);
+  if (!product) return res.redirect(302, '/shop.html');
+  res.type('html').send(renderProductPage(product));
+});
+
+app.get('/catalog.csv', (_req, res) => {
+  res.type('text/csv').send(renderCatalogCsv());
+});
+
+app.get('/checkout', (req, res) => {
+  res.redirect(302, checkoutRedirect(req.query.products));
+});
+
 app.get('/api/services', (_req, res) => res.json(SERVICES));
 app.get('/api/hours',   (_req, res) => res.json(OPENING_HOURS));
 

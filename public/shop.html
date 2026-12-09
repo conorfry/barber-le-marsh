@@ -41,6 +41,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           "@type": "Product",
           "name": "Barber le Marsh Grooming Hair Clay",
           "sku": "GC100A",
+          "url": "https://barberlemarsh.co.uk/shop/grooming-hair-clay",
           "description": "Strong hold with a clean matte finish. Workable all day — ideal for skin fades, textured crops, tapers and everything in between.",
           "image": "https://barberlemarsh.co.uk/products/01-grooming-hair-clay.jpg",
           "brand": {
@@ -63,6 +64,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           "@type": "Product",
           "name": "Barber le Marsh Defining Hair Cream",
           "sku": "DC100A",
+          "url": "https://barberlemarsh.co.uk/shop/defining-hair-cream",
           "description": "Strong hold with a natural shine. Defines shape and texture without the crunch — for slick-backs, side parts and polished, classic styles.",
           "image": "https://barberlemarsh.co.uk/products/02-defining-hair-cream.jpg",
           "brand": {
@@ -85,6 +87,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           "@type": "Product",
           "name": "Barber le Marsh Sea Salt Spray",
           "sku": "OS50A",
+          "url": "https://barberlemarsh.co.uk/shop/sea-salt-spray",
           "description": "Adds natural texture, volume and a lived-in finish. Spray through damp hair and air dry, or blow dry for extra lift. Wear it alone or as a base for clay.",
           "image": "https://barberlemarsh.co.uk/products/03-sea-salt-spray.jpg",
           "brand": {
@@ -107,6 +110,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           "@type": "Product",
           "name": "Barber le Marsh Beard & Face Moisturiser",
           "sku": "BM50SWA",
+          "url": "https://barberlemarsh.co.uk/shop/beard-face-moisturiser",
           "description": "A lightweight daily moisturiser with hemp oil for beard and skin. Massage in after washing to soften, condition and keep things looking sharp.",
           "image": "https://barberlemarsh.co.uk/products/04-beard-face-moisturiser.jpg",
           "brand": {
@@ -129,6 +133,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           "@type": "Product",
           "name": "Barber le Marsh Texture Hair Paste",
           "sku": "TP100A",
+          "url": "https://barberlemarsh.co.uk/shop/texture-hair-paste",
           "description": "Builds piecey texture and movement with a pliable hold you can rework through the day. Great for messy crops and choppy, lived-in styles.",
           "image": "https://barberlemarsh.co.uk/products/05-texture-hair-paste.jpg",
           "brand": {
@@ -151,6 +156,7 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
           "@type": "Product",
           "name": "Barber le Marsh Shaping Hair Paste",
           "sku": "SP100A",
+          "url": "https://barberlemarsh.co.uk/shop/shaping-hair-paste",
           "description": "Firm, flexible control for shaping and structure. Work through dry hair to sculpt quiffs, pompadours and longer styles that hold their line.",
           "image": "https://barberlemarsh.co.uk/products/06-shaping-hair-paste.jpg",
           "brand": {
@@ -316,6 +322,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
       padding: 4px 12px;
     }
 
+    .product-link { color: inherit; text-decoration: none; }
+    .product-link::after { content: ""; position: absolute; inset: 0; }
+    .product-card { position: relative; }
+    .product-media { z-index: 1; }
+    .product-buy { position: relative; z-index: 2; text-decoration: none; color: #fff; background: #1B4332; border-color: #1B4332; }
+    .product-buy:hover { background: #14352A; }
+
     .visit-section {
       margin-top: 64px;
       background: rgba(255,255,255,.03);
@@ -397,13 +410,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
         </div>
         <div class="product-body">
           <p class="product-tag">Clay</p>
-          <h2 class="product-name">Grooming Hair Clay</h2>
+          <h2 class="product-name"><a href="/shop/grooming-hair-clay" class="product-link">Grooming Hair Clay</a></h2>
           <p class="product-notes">Coconut &amp; Citrus · Strong hold · Matte finish</p>
           <p class="product-desc">Strong hold with a clean matte finish. Workable all day — ideal for skin fades, textured crops, tapers and everything in between.</p>
           <div class="product-footer">
             <span class="product-price">£15</span>
             <span class="product-size">100ml</span>
-            <span class="product-badge">Click &amp; Collect</span>
+            <a href="/shop/grooming-hair-clay" class="product-badge product-buy">Buy</a>
           </div>
         </div>
       </article>
@@ -417,13 +430,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
         </div>
         <div class="product-body">
           <p class="product-tag">Cream</p>
-          <h2 class="product-name">Defining Hair Cream</h2>
+          <h2 class="product-name"><a href="/shop/defining-hair-cream" class="product-link">Defining Hair Cream</a></h2>
           <p class="product-notes">Lavender &amp; Vanilla · Strong hold · Natural shine</p>
           <p class="product-desc">Strong hold with a natural shine. Defines shape and texture without the crunch — for slick-backs, side parts and polished, classic styles.</p>
           <div class="product-footer">
             <span class="product-price">£15</span>
             <span class="product-size">100ml</span>
-            <span class="product-badge">Click &amp; Collect</span>
+            <a href="/shop/defining-hair-cream" class="product-badge product-buy">Buy</a>
           </div>
         </div>
       </article>
@@ -435,13 +448,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
         </div>
         <div class="product-body">
           <p class="product-tag">Spray</p>
-          <h2 class="product-name">Sea Salt Spray</h2>
+          <h2 class="product-name"><a href="/shop/sea-salt-spray" class="product-link">Sea Salt Spray</a></h2>
           <p class="product-notes">Tropical Coconut · Volume · Beach texture</p>
           <p class="product-desc">Adds natural texture, volume and a lived-in finish. Spray through damp hair and air dry, or blow dry for extra lift. Wear it alone or as a base for clay.</p>
           <div class="product-footer">
             <span class="product-price">£9</span>
             <span class="product-size">50ml</span>
-            <span class="product-badge">Click &amp; Collect</span>
+            <a href="/shop/sea-salt-spray" class="product-badge product-buy">Buy</a>
           </div>
         </div>
       </article>
@@ -453,13 +466,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
         </div>
         <div class="product-body">
           <p class="product-tag">Moisturiser</p>
-          <h2 class="product-name">Beard &amp; Face Moisturiser</h2>
+          <h2 class="product-name"><a href="/shop/beard-face-moisturiser" class="product-link">Beard &amp; Face Moisturiser</a></h2>
           <p class="product-notes">Sandalwood · Daily nourishment</p>
           <p class="product-desc">A lightweight daily moisturiser with hemp oil for beard and skin. Massage in after washing to soften, condition and keep things looking sharp.</p>
           <div class="product-footer">
             <span class="product-price">£18</span>
             <span class="product-size">50ml</span>
-            <span class="product-badge">Click &amp; Collect</span>
+            <a href="/shop/beard-face-moisturiser" class="product-badge product-buy">Buy</a>
           </div>
         </div>
       </article>
@@ -473,13 +486,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
         </div>
         <div class="product-body">
           <p class="product-tag">Paste</p>
-          <h2 class="product-name">Texture Hair Paste</h2>
+          <h2 class="product-name"><a href="/shop/texture-hair-paste" class="product-link">Texture Hair Paste</a></h2>
           <p class="product-notes">Lemon &amp; Bergamot · Texture · Movement</p>
           <p class="product-desc">Builds piecey texture and movement with a pliable hold you can rework through the day. Great for messy crops and choppy, lived-in styles.</p>
           <div class="product-footer">
             <span class="product-price">£15</span>
             <span class="product-size">100ml</span>
-            <span class="product-badge">Click &amp; Collect</span>
+            <a href="/shop/texture-hair-paste" class="product-badge product-buy">Buy</a>
           </div>
         </div>
       </article>
@@ -493,13 +506,13 @@ src="https://www.facebook.com/tr?id=1310190450505515&ev=PageView&noscript=1"
         </div>
         <div class="product-body">
           <p class="product-tag">Paste</p>
-          <h2 class="product-name">Shaping Hair Paste</h2>
+          <h2 class="product-name"><a href="/shop/shaping-hair-paste" class="product-link">Shaping Hair Paste</a></h2>
           <p class="product-notes">Cinnamon &amp; Nutmeg · Shape · Control</p>
           <p class="product-desc">Firm, flexible control for shaping and structure. Work through dry hair to sculpt quiffs, pompadours and longer styles that hold their line.</p>
           <div class="product-footer">
             <span class="product-price">£15</span>
             <span class="product-size">100ml</span>
-            <span class="product-badge">Click &amp; Collect</span>
+            <a href="/shop/shaping-hair-paste" class="product-badge product-buy">Buy</a>
           </div>
         </div>
       </article>
