@@ -129,7 +129,7 @@ function writeBookings(data) {
 
 // ── Shop: product pages, Meta catalogue feed, Instagram checkout ───────────
 
-const { renderProductPage, renderCatalogCsv, checkoutRedirect, PRODUCTS } = require('./product-page');
+const { renderProductPage, renderCatalogCsv, PRODUCTS } = require('./product-page');
 
 app.get('/shop/:slug', (req, res) => {
   const product = PRODUCTS.find(p => p.slug === req.params.slug);
@@ -141,8 +141,12 @@ app.get('/catalog.csv', (_req, res) => {
   res.type('text/csv').send(renderCatalogCsv());
 });
 
-app.get('/checkout', (req, res) => {
-  res.redirect(302, checkoutRedirect(req.query.products));
+const { checkoutHandler, renderOrderConfirmed } = require('./checkout');
+
+app.get('/checkout', checkoutHandler);
+
+app.get('/order-confirmed', (_req, res) => {
+  res.type('html').send(renderOrderConfirmed());
 });
 
 app.get('/api/services', (_req, res) => res.json(SERVICES));
