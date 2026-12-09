@@ -22,7 +22,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/01-grooming-hair-clay.jpg', '/products/01-grooming-hair-clay-texture.jpg'],
     inStock: true,
-    buyUrl: '',
+    buyUrl: 'https://buy.stripe.com/14AdR86Z11mHd1x0NWaEE00',
   },
   {
     sku: 'DC100A',
@@ -38,7 +38,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/02-defining-hair-cream.jpg', '/products/02-defining-hair-cream-texture.jpg'],
     inStock: true,
-    buyUrl: '',
+    buyUrl: 'https://buy.stripe.com/5kQ9AS9796H17Hd9ksaEE01',
   },
   {
     sku: 'OS50A',
@@ -54,7 +54,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/03-sea-salt-spray.jpg'],
     inStock: true,
-    buyUrl: '',
+    buyUrl: 'https://buy.stripe.com/9B6eVc2IL6H17Hd9ksaEE04',
   },
   {
     sku: 'BM50SWA',
@@ -70,7 +70,7 @@ const PRODUCTS = [
     category: 'Grooming',
     images: ['/products/04-beard-face-moisturiser.jpg'],
     inStock: true,
-    buyUrl: '',
+    buyUrl: 'https://buy.stripe.com/eVq14m0ADghB1iP68gaEE05',
   },
   {
     sku: 'TP100A',
@@ -86,7 +86,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/05-texture-hair-paste.jpg', '/products/05-texture-hair-paste-texture.jpg'],
     inStock: true,
-    buyUrl: '',
+    buyUrl: 'https://buy.stripe.com/28E28qabd8P9gdJ2W4aEE02',
   },
   {
     sku: 'SP100A',
@@ -102,7 +102,7 @@ const PRODUCTS = [
     category: 'Hair Styling',
     images: ['/products/06-shaping-hair-paste.jpg', '/products/06-shaping-hair-paste-texture.jpg'],
     inStock: true,
-    buyUrl: '',
+    buyUrl: 'https://buy.stripe.com/3cI3cuabd0iD3qX68gaEE03',
   },
 ];
 
